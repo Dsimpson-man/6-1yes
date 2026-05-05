@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雅思阅读真题解析 · 全集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f2eb;
+            font-family: 'Georgia', 'Songti SC', serif;
+            color: #2b2b2b;
+            margin: 0;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            text-align: center;
+            color: #4a3928;
+            border-bottom: 3px double #c4a27f;
+            padding-bottom: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #5e4a34;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .part-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .part-tab {
+            padding: 0.8rem 2rem;
+            background: #fffef9;
+            border: 2px solid #c4a27f;
+            border-radius: 0.8rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Georgia', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #5e4a34;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .part-tab:hover {
+            background: #c4a27f;
+            color: #fffef9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .part-tab.active {
+            background: #5e4a34;
+            color: #fffef9;
+            border-color: #5e4a34;
+        }
+
+        .part-section {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .part-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .part-header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: #fffef9;
+            border-radius: 0.8rem;
+            border: 1px solid #e9dfcc;
+        }
+
+        .part-header h2 {
+            color: #4a3928;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .part-header p {
+            color: #7f6b51;
+            font-size: 0.95rem;
+        }
+
+        .article-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .article-list li {
+            margin: 0.6rem 0;
+            background: #fffef9;
+            border-radius: 0.8rem;
+            padding: 0.7rem 1.2rem;
+            border: 1px solid #e9dfcc;
+            transition: 0.2s;
+        }
+
+        .article-list li:hover {
+            transform: translateX(5px);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .article-list a {
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: 550;
+            color: #5e4a34;
+        }
+
+        .article-list a:hover {
+            color: #8b6942;
+            text-decoration: underline;
+        }
+
+        .note {
+            font-size: 0.85rem;
+            color: #7f6b51;
+            margin-left: 1rem;
+        }
+
+        .coming-soon {
+            text-align: center;
+            padding: 3rem;
+            color: #7f6b51;
+            font-size: 1.2rem;
+        }
+
+        .coming-soon-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .part-tabs {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .part-tab {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🐋 雅思阅读真题解析</h1>
+        <p class="subtitle">中英对照 · 答案句标注 · 系统学习</p>
+
+        <div class="part-tabs">
+            <button class="part-tab" id="tab-part1" onclick="showPart('part1')"> Part 1</button>
+            <button class="part-tab" id="tab-part2" onclick="showPart('part2')">📗 Part 2</button>
+            <button class="part-tab" id="tab-part3" onclick="showPart('part3')">📚 Part 3</button>
+        </div>
+
+        <!-- Part 1 内容 -->
+        <div id="part1" class="part-section active">
+            <div class="part-header">
+                <h2>Part 1 - 基础阅读</h2>
+                <p>共收录 30 篇 Passage 1 解析</p>
+            </div>
+            <ul class="article-list">
+                <li><a href="lib-part1/article_4.html">4. Ambergris 龙涎香</a> <span class="note">✅</span></li>
+                <li><a href="lib-part1/article_8.html">8. Fishbourne Roman Palace 罗马宫殿</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_9.html">9. Listening to the Ocean 海洋探测</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_10.html">10. Maori Fish Hooks 毛利鱼钩</a> <span class="note">✅</span></li>
+                <li><a href="lib-part1/article_12.html">12. Rubber 橡胶</a> <span class="note">✅</span></li>
+                <li><a href="lib-part1/article_14.html">14. Sydney Opera House 悉尼歌剧院</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_18.html">18. The History of Tea 茶叶的历史</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_19.html">19. The Impact of the Potato 土豆的影响</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_24.html">24. The Pearls 珍珠</a> <span class="note">✅</span></li>
+                <li><a href="lib-part1/article_28.html">28. Triumph of the City 城市的胜利</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_30.html">30. What Lucy Taught Us 露西化石</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_31.html">31. William Gilbert and Magnetism 电磁学之父</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_32.html">32. Wood 新西兰木材产业</a> <span class="note">✅</span></li>
+                <li><a href="lib-part1/article_102.html">102. Katherine Mansfield 新西兰作家</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_116.html">116. The Development of Plastics 塑料发展史</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_122.html">122. Footprints in the Mud 恐龙脚印</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_126.html">126. Dolls through the ages 玩偶变迁史</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_128.html">128. The Pyramid of Cestius 罗马金字塔</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_139.html">139. Sleep Study on Hunter‑Gatherers 部落睡眠研究</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_146.html">146. The Early History of Olive Oil 橄榄油历史</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_152.html">152. Sorry—who are you 脸盲症</a> <span class="note">✅</span></li>
+                <li><a href="lib-part1/article_155.html">155. A Brief History of Humans and Food 人类食物史</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_181.html">181. Dust and the American West 美国西部尘埃</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_200.html">200. Australia’s Airborne Dentists 澳洲飞行牙医</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_211.html">211. Ahead of its time 新西兰头骨</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_216.html">216. Australia’s cane toad problem 澳洲蟾蜍</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_227.html">227. The Whale Goes to Court 鲸鱼油</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_229.html">229. New Understanding of Giraffes 野生长颈鹿</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_230.html">230. The History of the Pencil 铅笔的历史</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_231.html">231. The History of the Pencil (流程图) 铅笔历史·流程图版</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part1/article_1.html">1. A Brief History of Tea 茶叶简史</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part1/article_2.html">2. A survivor's story 新西兰猫头鹰</a> <span class="note">✅</span></li>
+            </ul>
+        </div>
+
+        <!-- Part 2 内容 -->
+        <div id="part2" class="part-section">
+            <div class="part-header">
+                <h2>Part 2 - 进阶阅读</h2>
+                <p>共收录 28 篇 Passage 2 解析</p>
+            </div>
+            <ul class="article-list">
+                <li><a href="lib-part2/article_33.html">33. A new look for Talbot Park 奥克兰社区改造</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_34.html">34. A unique golden textile 蜘蛛丝</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part2/article_36.html">36. Bird Migration 鸟类迁徙</a> <span class="note">✅</span></li>
+                <li><a href="lib-part2/article_39.html">39. How are deserts formed 沙漠成因</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part2/article_41.html">41. Intelligent behaviour in birds 鸟类智慧行为</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_43.html">43. Learning from the Romans 罗马混凝土</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_45.html">45. Playing soccer 街头足球</a> <span class="note">✅</span></li>
+                <li><a href="lib-part2/article_46.html">46. Roller coaster 过山车</a> <span class="note">✅</span></li>
+                <li><a href="lib-part2/article_50.html">50. The conquest of malaria in Italy 意大利疟疾防治</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_52.html">52. The fascinating world of attine ants 切叶蚁</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_56.html">56. The return of monkey life 猴群回归</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_57.html">57. The Tasmanian Tiger 袋狼</a> <span class="note">✅</span></li>
+                <li><a href="lib-part2/article_107.html">107. A study of western celebrity 西方名人</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_112.html">112. The Importance of Law 法律的意义</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_113.html">113. Herbal Medicines 新西兰草药</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part2/article_115.html">115. Mind Music 脑海中的音乐</a> <span class="note">✅</span></li>
+                <li><a href="lib-part2/article_117.html">117. Stress Less 工作压力</a> <span class="note">✅</span></li>
+                <li><a href="lib-part2/article_119.html">119. The Constant Evolution of the Humble Tomato 番茄的演化</a>
+                    <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part2/article_120.html">120. Will Eating Less Make You Live Longer 节食与长寿</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_121.html">121. Muscle Loss 肌肉流失</a> <span class="note">✅</span></li>
+                <li><a href="lib-part2/article_143.html">143. Jellyfish – The Dominant Species 水母</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_156.html">156. New filter promises clean water for millions 新型泥土净水器</a>
+                    <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part2/article_164.html">164. The Power of Smell 嗅觉的力量</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part2/article_176.html">176. Urban Regeneration 柏林公园改造</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part2/article_201.html">201. Multi-tasking and the brain 大脑与多任务处理</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_225.html">225. The problem of graffiti 涂鸦之困</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_232.html">232. The origin and development of applause 掌声的历史</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part2/article_233.html">233. Why don’t we sleep 失眠的原因</a> <span class="note">✅</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Part 3 内容 -->
+        <div id="part3" class="part-section">
+            <div class="part-header">
+                <h2>Part 3 - 高级阅读</h2>
+                <p>共收录 26 篇 Passage 3 解析</p>
+            </div>
+            <ul class="article-list">
+                <li><a href="lib-part3/article_60.html">60. A closer examination of a study on verbal and non-verbal
+                        messages
+                        语言表达研究</a> <span class="note">✅</span></li>
+                <li><a href="lib-part3/article_61.html">61. Book Review: The Discovery of Slowness 富兰克林(慢的发现)</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_65.html">65. Does class size matter 课堂规模</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_66.html">66. Elephant Communication 大象交流</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_71.html">71. Jean Piaget (1896–1980) 让·皮亚杰</a> <span
+                        class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_75.html">75. Life on Mars 火星地球化改造</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_76.html">76. Living dunes 流动沙丘</a> <span class="note">✅</span></li>
+                <li><a href="lib-part3/article_80.html">80. Rebranding art museums 博物馆品牌重塑</a> <span
+                        class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_81.html">81. Robert Louis Stevenson 苏格兰作家</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_82.html">82. Some views on the use of headphones 耳机使用</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_83.html">83. Termite Mounds 白蚁丘</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_85.html">85. The Art of Deception 欺骗的艺术</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_91.html">91. The New Zealand writer Margaret Mahy 新西兰女作家</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_95.html">95. The Significant Role of Mother Tongue in Education 母语教育</a>
+                    <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_96.html">96. The tuatara – past and future 新西兰蜥蜴</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_99.html">99. Voynich Manuscript 伏尼契手稿</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_104.html">104. Star Performers 明星员工</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_118.html">118. Neanderthal Technology 尼安德特人的生存技艺</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_127.html">127. Science and Filmmaking 电影科学(CGI)</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_130.html">130. Tasmania's Museum of Old and New Art 塔斯马尼亚古今艺术博物馆 MONA</a>
+                    <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_137.html">137. What is social history 社会史</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_162.html">162. Sea Change for Salinity 土地盐碱化</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_167.html">167. Sign, Baby, Sign! 美国手语</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_184.html">184. The strange world of sight 奇异的视觉世界</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_204.html">204. When people are 'deaf' to music 失乐症</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_206.html">206. 200 Years of Australian Landscapes at the Royal Academy in
+                        London
+                        澳洲风景展</a> <span class="note">✅</span></li>
+                <li><a href="lib-part3/article_212.html">212. Children's literature studies today 儿童文学</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_218.html">218. The Causes of Linguistic Change 语音的演变</a> <span
+                        class="note">✅</span></li>
+                <li><a href="lib-part3/article_219.html">219. The origin of language 语言的起源</a> <span
+                        class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_224.html">224. Risk taking 风险感知</a> <span class="note">✅</span>
+                </li>
+                <li><a href="lib-part3/article_228.html">228. On art and artists 艺术与艺术家</a> <span class="note">✅</span>
+                </li>
+            </ul>
+        </div>
+
+        <script>
+            function showPart(partId) {
+                // 隐藏所有区域
+                document.querySelectorAll('.part-section').forEach(section => {
+                    section.classList.remove('active');
+                });
+                // 移除所有标签的激活状态
+                document.querySelectorAll('.part-tab').forEach(tab => {
+                    tab.classList.remove('active');
+                });
+                // 显示所选区域
+                document.getElementById(partId).classList.add('active');
+                // 激活对应标签
+                document.getElementById('tab-' + partId).classList.add('active');
+            }
+
+            // 根据 URL 参数自动切换到对应 Part
+            (function () {
+                const urlParams = new URLSearchParams(window.location.search);
+                const part = urlParams.get('part');
+                if (part === '1') {
+                    showPart('part1');
+                } else if (part === '2') {
+                    showPart('part2');
+                } else if (part === '3') {
+                    showPart('part3');
+                } else {
+                    // 默认显示 Part 1
+                    showPart('part1');
+                }
+            })();
+        </script>
+</body>
+
+</html>

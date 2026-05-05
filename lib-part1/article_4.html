@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Ambergris 龙涎香 · 雅思阅读解析</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f2eb;
+            font-family: 'Georgia', 'Times New Roman', '宋体', 'Songti SC', 'Noto Serif SC', serif;
+            display: flex;
+            justify-content: center;
+            padding: 2.5rem 1rem;
+            line-height: 1.6;
+            color: #2b2b2b;
+        }
+
+        .paper {
+            max-width: 960px;
+            width: 100%;
+            background: #fffef9;
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+            border-radius: 1.75rem;
+            padding: 3rem 2.8rem;
+            border: 1px solid #e9dfcc;
+        }
+
+        @media (max-width: 640px) {
+            .paper {
+                padding: 2rem 1.5rem;
+                border-radius: 1.25rem;
+            }
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: #4a3928;
+            border-bottom: 3px double #c4a27f;
+            padding-bottom: 0.6rem;
+            margin-bottom: 1.8rem;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 550;
+            color: #5e4a34;
+            margin-top: 2.5rem;
+            margin-bottom: 1.2rem;
+            border-left: 6px solid #b3966f;
+            padding-left: 1.2rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 550;
+            color: #6e5940;
+            margin: 1.8rem 0 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .section-label {
+            background-color: #e7d7bd;
+            color: #3e3322;
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 0.2rem 0.9rem;
+            border-radius: 30px;
+            letter-spacing: 0.5px;
+            margin-right: 0.5rem;
+        }
+
+        .question-block {
+            margin: 1.75rem 0;
+            padding: 1.2rem 1.5rem;
+            background: #fdfaf5;
+            border-radius: 1rem;
+            border: 1px solid #eddcc9;
+        }
+
+        .question-block p {
+            margin: 0.5rem 0;
+        }
+
+        .en-question,
+        .en-text {
+            font-style: normal;
+            font-weight: 500;
+            color: #2d3e4f;
+        }
+
+        .zh-text {
+            color: #5b4b38;
+            margin-left: 0.75rem;
+            font-weight: 400;
+        }
+
+        .answer-highlight {
+            font-weight: 700;
+            background-color: #f7e9d3;
+            padding: 0.1rem 0.4rem;
+            border-radius: 0.3rem;
+            color: #2a2a2a;
+            font-size: 1.05rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px dashed #dbc7a8;
+            margin: 2rem 0 1.5rem;
+        }
+
+        .summary-box {
+            background: #fbf6ed;
+            border-radius: 0.9rem;
+            padding: 1rem 1.4rem;
+            margin: 1.2rem 0;
+            border-left: 4px solid #b99a6b;
+        }
+
+        .parallel {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.5rem;
+            margin: 0.5rem 0;
+        }
+
+        .parallel .en-text {
+            font-weight: 500;
+        }
+
+        .flex-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 0.5rem 1.5rem;
+        }
+
+        .replacement-badge {
+            background: #e8ddcc;
+            color: #3e3626;
+            font-size: 0.85rem;
+            padding: 0.2rem 0.75rem;
+            border-radius: 30px;
+            white-space: nowrap;
+        }
+
+        .not-given {
+            color: #7f6b51;
+            font-style: italic;
+        }
+
+        /* 段落总结卡片 */
+        .summary-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 1.2rem 0;
+        }
+
+        .summary-item {
+            background: #faf7f0;
+            border-radius: 0.8rem;
+            padding: 0.9rem 1.3rem;
+            border: 1px solid #e2d3bb;
+        }
+
+        .summary-item strong {
+            color: #5a3e28;
+        }
+
+        .summary-item .en-summary {
+            color: #2c3a44;
+            margin-top: 0.25rem;
+            font-style: normal;
+        }
+
+        footer {
+            margin-top: 2.8rem;
+            text-align: right;
+            font-size: 0.8rem;
+            color: #ae9e88;
+            border-top: 1px solid #e5d9c4;
+            padding-top: 1rem;
+        }
+
+        button,
+        .btn-top {
+            background: none;
+            border: none;
+            color: #7f6c51;
+            cursor: pointer;
+            font-size: 0.9rem;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="paper">
+        <h1>🐋 Ambergris · 龙涎香</h1>
+
+        <!-- 段落总结区域 -->
+        <h2>📌 段落总结</h2>
+        <div class="summary-grid">
+            <div class="summary-item">
+                <strong>第一段</strong><br>
+                <span class="zh-text">古代龙涎香价值极高，用作香料和定香剂，常在海面或岸边被发现，但其来源曾是个谜。</span><br>
+                <span class="en-summary">In the ancient world, ambergris was highly prized for its medicinal properties,
+                    used as a spice, and valued as a fixing agent in perfume. Most was found floating on the sea or
+                    washed ashore, but its origins were confused.</span>
+            </div>
+            <div class="summary-item">
+                <strong>第二段</strong><br>
+                <span class="zh-text">历史上，龙涎香和琥珀因名称和来源相似而常被混淆，但赫尔曼·梅尔维尔在《白鲸》中明确指出两者外观和质地的区别。</span><br>
+                <span class="en-summary">Historically, ambergris was confused with amber. Herman Melville in Moby Dick
+                    clarified that amber is a hard, odourless, fossilized resin, while ambergris is a soft, waxy,
+                    fragrant substance found only at sea.</span>
+            </div>
+            <div class="summary-item">
+                <strong>第三段</strong><br>
+                <span class="zh-text">到1851年，科学家通过研究证实了龙涎香来源于抹香鲸，确认了13世纪马可·波罗的观察。</span><br>
+                <span class="en-summary">By 1851, scientists confirmed that ambergris originates from sperm whales,
+                    substantiating Marco Polo's 13th-century observation of a whale vomiting it up.</span>
+            </div>
+            <div class="summary-item">
+                <strong>第四段</strong><br>
+                <span class="zh-text">抹香鲸是最大的齿鲸，能深潜至3000米，并停留两小时以上捕食巨型乌贼。</span><br>
+                <span class="en-summary">The sperm whale, the largest toothed whale, can dive up to 3,000 metres and
+                    stay submerged for over two hours, primarily to hunt giant squid.</span>
+            </div>
+            <div class="summary-item">
+                <strong>第五段</strong><br>
+                <span class="zh-text">龙涎香源于抹香鲸为包裹难以消化的鱿鱼喙而产生的分泌物，排出后遇空气硬化并散发芳香。</span><br>
+                <span class="en-summary">Ambergris forms from a secretion in the whale's intestine, produced to coat
+                    indigestible squid beaks. Vomited out and exposed to air, it hardens into a waxy, aromatic
+                    substance.</span>
+            </div>
+            <div class="summary-item">
+                <strong>第六段</strong><br>
+                <span class="zh-text">抹香鲸曾遭大量捕杀，龙涎香作为副产品被获取。1984年捕鲸禁令前，其贸易已被禁止，在香水中的用途也被取代。</span><br>
+                <span class="en-summary">Sperm whales were heavily hunted, with ambergris obtained as a by-product.
+                    Trade was banned even before the 1984 hunting moratorium, and its use in perfume was supplanted by
+                    other materials.</span>
+            </div>
+        </div>
+
+        <!-- 题型题干翻译 -->
+        <h2>📋 题型题干 & 选项翻译</h2>
+
+        <h3><span class="section-label">Questions 1–6</span> 分类题</h3>
+        <div class="question-block">
+            <p class="en-text"><em>Classify the following statements as referring to</em></p>
+            <p class="en-text"><strong>A</strong> ambergris only &nbsp;&nbsp; <strong>B</strong> amber only &nbsp;&nbsp;
+                <strong>C</strong> both ambergris and amber &nbsp;&nbsp; <strong>D</strong> neither ambergris nor amber
+            </p>
+            <p class="zh-text">将下列陈述归类为：<strong>A</strong> 仅龙涎香 · <strong>B</strong> 仅琥珀 · <strong>C</strong> 龙涎香和琥珀两者 ·
+                <strong>D</strong> 既非龙涎香也非琥珀
+            </p>
+            <hr style="margin:0.8rem 0;">
+            <p><span class="en-text">1. very expensive</span> <span class="zh-text">—— 非常昂贵</span></p>
+            <p><span class="en-text">2. a food flavouring</span> <span class="zh-text">—— 一种食物调味品</span></p>
+            <p><span class="en-text">3. used as currency</span> <span class="zh-text">—— 被用作货币</span></p>
+            <p><span class="en-text">4. sweet-smelling</span> <span class="zh-text">—— 气味芳香</span></p>
+            <p><span class="en-text">5. referred to by Herman Melville</span> <span class="zh-text">——
+                    被赫尔曼·梅尔维尔提及</span></p>
+            <p><span class="en-text">6. can be seen through</span> <span class="zh-text">—— 可以被看穿</span></p>
+        </div>
+
+        <h3><span class="section-label">Questions 7–9</span> 流程图填空</h3>
+        <div class="question-block">
+            <p><strong class="en-text">How ambergris is formed</strong> · 龙涎香是如何形成的</p>
+            <p class="en-text">Ambergris is formed in whales because of problems digesting the <strong>7 <span
+                        class="answer-highlight">beaks</span></strong> of giant squid.</p>
+            <p class="zh-text">龙涎香在鲸体内形成，是因为消化巨型乌贼的 <strong>7 喙</strong> 时出现问题。</p>
+            <p style="text-align:center; margin:0.3rem 0;">↓</p>
+            <p class="en-text">Black liquid is produced and is <strong>8 <span class="answer-highlight">vomited
+                        up</span></strong> from time to time.</p>
+            <p class="zh-text">黑色液体产生，并不时地被 <strong>8 呕吐出来</strong>。</p>
+            <p style="text-align:center; margin:0.3rem 0;">↓</p>
+            <p class="en-text">The liquid <strong>9 <span class="answer-highlight">hardens</span></strong> on contact
+                with the air.</p>
+            <p class="zh-text">这种液体接触空气后 <strong>9 硬化</strong>。</p>
+        </div>
+
+        <h3><span class="section-label">Questions 10–13</span> 判断题</h3>
+        <div class="question-block">
+            <p class="en-text"><em>TRUE if the statement agrees with the information · FALSE if the statement
+                    contradicts · NOT GIVEN if there is no information on this</em></p>
+            <p class="zh-text"><strong>TRUE</strong> 一致 · <strong>FALSE</strong> 矛盾 · <strong>NOT GIVEN</strong> 无信息</p>
+            <hr style="margin:0.8rem 0;">
+            <p><span class="en-text">10. In the 20th century, most of the world's ambergris came from processing dead
+                    whales.</span><br><span class="zh-text">在20世纪，世界上大部分龙涎香来自处理死鲸。</span></p>
+            <p><span class="en-text">11. The value of ambergris has increased recently.</span><br><span
+                    class="zh-text">龙涎香的价值近来有所增加。</span></p>
+            <p><span class="en-text">12. Ambergris remains an important ingredient in perfume.</span><br><span
+                    class="zh-text">龙涎香仍然是香水中的重要成分。</span></p>
+            <p><span class="en-text">13. New uses have recently been found for ambergris.</span><br><span
+                    class="zh-text">近来发现了龙涎香的新用途。</span></p>
+        </div>
+
+        <!-- 真题解析 -->
+        <h2>🔍 真题解析</h2>
+
+        <h3>📌 Questions 1–6 分类题</h3>
+
+        <div class="question-block">
+            <p><strong>1. 答案：C (both)</strong></p>
+            <p class="en-text">题干：very expensive</p>
+            <p class="zh-text">非常昂贵</p>
+            <p class="en-text">答案句：…ambergris was worth its weight in gold.</p>
+            <p class="zh-text">……龙涎香价值曾等同于同等重量的黄金。</p>
+            <p class="en-text">答案句：Both substances were rare and costly.</p>
+            <p class="zh-text">两种物质都稀有且昂贵。</p>
+            <p><span class="replacement-badge">同义替换：very expensive = was worth its weight in gold / rare and
+                    costly</span></p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>2. 答案：A (ambergris only)</strong></p>
+            <p class="en-text">题干：a food flavouring</p>
+            <p class="zh-text">一种食物调味品</p>
+            <p class="en-text">答案句：…was widely used as a spice, which was believed to be an aphrodisiac when added to
+                food or wine.</p>
+            <p class="zh-text">……被广泛用作香料，据信添加进食物或酒中是一种春药。</p>
+            <p><span class="replacement-badge">a food flavouring = a spice</span></p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>3. 答案：D (neither)</strong></p>
+            <p class="en-text">题干：used as currency</p>
+            <p class="zh-text">被用作货币</p>
+            <p class="not-given">原文未提及将龙涎香或琥珀用作货币的任何信息。</p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>4. 答案：A (ambergris only)</strong></p>
+            <p class="en-text">题干：sweet-smelling</p>
+            <p class="zh-text">气味芳香</p>
+            <p class="en-text">答案句：Ambergris itself is pleasantly aromatic, especially when warmed…</p>
+            <p class="zh-text">龙涎香本身气味宜人芳香，尤其是加热时……</p>
+            <p class="en-text">对照：…amber is a hard, transparent, brittle, odourless substance…</p>
+            <p class="zh-text">琥珀是一种坚硬、透明、易碎、无气味的物质。</p>
+            <p><span class="replacement-badge">sweet-smelling = pleasantly aromatic (对比 odourless)</span></p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>5. 答案：C (both)</strong></p>
+            <p class="en-text">题干：referred to by Herman Melville</p>
+            <p class="zh-text">被赫尔曼·梅尔维尔提及</p>
+            <p class="en-text">答案句：Though the word ambergris is but the French compound for grey amber… For amber,
+                though at times found on the sea-coast…</p>
+            <p class="zh-text">虽然ambergris这个词不过是法语中“灰色琥珀”的复合词……至于琥珀，虽然有时也能在海边找到……（梅尔维尔详细区分两者）</p>
+            <p><span class="replacement-badge">referred to = 被 Melville 讨论并区分</span></p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>6. 答案：B (amber only)</strong></p>
+            <p class="en-text">题干：can be seen through</p>
+            <p class="zh-text">可以被看穿</p>
+            <p class="en-text">答案句：…amber is a hard, transparent, brittle, odourless substance…</p>
+            <p class="zh-text">……琥珀是一种坚硬、透明、易碎、无气味的物质……</p>
+            <p><span class="replacement-badge">can be seen through = transparent</span></p>
+        </div>
+
+        <h3>📌 Questions 7–9 流程图填空</h3>
+
+        <div class="question-block">
+            <p><strong>7. 答案：beaks</strong></p>
+            <p class="en-text">题干：Ambergris is formed in whales because of problems digesting the <strong>7
+                    beaks</strong> of giant squid.</p>
+            <p class="zh-text">龙涎香在鲸体内形成，是因为消化巨型乌贼的 <strong>7 喙</strong> 时出现问题。</p>
+            <p class="en-text">答案句：It is from the problems the whales have in digesting the <strong>beaks</strong> of
+                such creatures that ambergris has its origins.</p>
+            <p class="zh-text">正是鲸鱼消化这类生物的<strong>喙</strong>时出现问题，龙涎香由此而来。</p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>8. 答案：vomited up</strong></p>
+            <p class="en-text">题干：Black liquid is produced and is <strong>8 vomited up</strong> from time to time.</p>
+            <p class="zh-text">黑色液体产生，并不时地被 <strong>8 呕吐出来</strong>。</p>
+            <p class="en-text">答案句：…but from time to time large quantities of the liquid are <strong>vomited up</strong>
+                by the whale.</p>
+            <p class="zh-text">……但鲸鱼会不时将大量这种液体<strong>呕吐出来</strong>。</p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>9. 答案：hardens</strong></p>
+            <p class="en-text">题干：The liquid <strong>9 hardens</strong> on contact with the air.</p>
+            <p class="zh-text">这种液体接触空气后 <strong>9 硬化</strong>。</p>
+            <p class="en-text">答案句：Once outside the whale's body and exposed to air, the substance
+                <strong>hardens</strong>…
+            </p>
+            <p class="zh-text">一旦排到鲸体外并接触空气，这种物质就<strong>硬化</strong>了……</p>
+            <p><span class="replacement-badge">on contact with the air = exposed to air</span></p>
+        </div>
+
+        <h3>📌 Questions 10–13 判断题</h3>
+
+        <div class="question-block">
+            <p><strong>10. 答案：TRUE</strong></p>
+            <p class="en-text">题干：In the 20th century, most of the world's ambergris came from processing dead whales.
+            </p>
+            <p class="zh-text">在20世纪，世界上大部分龙涎香来自处理死鲸。</p>
+            <p class="en-text">答案句：…and over 90 per cent of the annual worldwide total was acquired in this way, as a
+                by-product of commercial whaling.</p>
+            <p class="zh-text">……全球年总量的90%以上都是作为商业捕鲸的副产品以这种方式获取的。</p>
+            <p><span class="replacement-badge">processing dead whales = commercial whaling；most = over 90%</span></p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>11. 答案：NOT GIVEN</strong></p>
+            <p class="en-text">题干：The value of ambergris has increased recently.</p>
+            <p class="zh-text">龙涎香的价值近来有所增加。</p>
+            <p class="not-given">原文第六段只提到龙涎香在香水制造中被替代，未提及其价值近期是否增加。</p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>12. 答案：FALSE</strong></p>
+            <p class="en-text">题干：Ambergris remains an important ingredient in perfume.</p>
+            <p class="zh-text">龙涎香仍然是香水中的重要成分。</p>
+            <p class="en-text">答案句：…so ambergris was <strong>supplanted</strong> in the making of perfume by other
+                materials…</p>
+            <p class="zh-text">……因此龙涎香在香水制造中已被其他材料<strong>取代</strong>……</p>
+            <p><span class="replacement-badge">remains important ≠ was supplanted (被取代)</span></p>
+        </div>
+
+        <div class="question-block">
+            <p><strong>13. 答案：NOT GIVEN</strong></p>
+            <p class="en-text">题干：New uses have recently been found for ambergris.</p>
+            <p class="zh-text">近来发现了龙涎香的新用途。</p>
+            <p class="not-given">原文没有提及龙涎香近期是否发现了新用途。</p>
+        </div>
+
+        <footer>
+            雅思阅读解析 · Ambergris 龙涎香<br>答案与原文依据均来自《4. P1 - Ambergris 龙涎香》
+        </footer>
+    </div>
+    <a href="../index.html?part=1" style="
+            position: fixed;
+            right: 20px;
+            bottom: 30px;
+            background: #5e4a34;
+            color: #fffef9;
+            padding: 0.6rem 1.2rem;
+            border-radius: 3rem;
+            font-family: 'Georgia', serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 999;
+            transition: 0.2s;
+            border: 1px solid #b3966f;
+        " onmouseover="this.style.background='#8b6942'" onmouseout="this.style.background='#5e4a34'">
+        🏠 返回主页
+    </a>
+</body>
+
+</html>

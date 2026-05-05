@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voynich Manuscript 伏尼契手稿 · 雅思阅读解析</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f2eb;
+            font-family: 'Georgia', 'Songti SC', serif;
+            display: flex;
+            justify-content: center;
+            padding: 2.5rem 1rem;
+            color: #2b2b2b;
+            line-height: 1.6;
+        }
+
+        .paper {
+            max-width: 960px;
+            width: 100%;
+            background: #fffef9;
+            border-radius: 1.75rem;
+            padding: 3rem 2.8rem;
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e9dfcc;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            text-align: center;
+            color: #4a3928;
+            border-bottom: 3px double #c4a27f;
+            padding-bottom: 0.6rem;
+            margin-bottom: 1.8rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #5e4a34;
+            margin: 2.5rem 0 1.2rem;
+            border-left: 6px solid #b3966f;
+            padding-left: 1.2rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: #6e5940;
+            margin: 1.8rem 0 0.8rem;
+        }
+
+        .section-label {
+            background: #e7d7bd;
+            color: #3e3322;
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 0.2rem 0.9rem;
+            border-radius: 30px;
+        }
+
+        .question-block {
+            margin: 1.75rem 0;
+            padding: 1.2rem 1.5rem;
+            background: #fdfaf5;
+            border-radius: 1rem;
+            border: 1px solid #eddcc9;
+        }
+
+        .en-text,
+        .en-question {
+            font-weight: 500;
+            color: #2d3e4f;
+        }
+
+        .zh-text {
+            color: #5b4b38;
+            margin-left: 0.75rem;
+        }
+
+        .answer-highlight {
+            font-weight: 700;
+            background: #f7e9d3;
+            padding: 0.1rem 0.4rem;
+            border-radius: 0.3rem;
+            color: #2a2a2a;
+        }
+
+        .replacement-badge {
+            background: #e8ddcc;
+            color: #3e3626;
+            font-size: 0.85rem;
+            padding: 0.2rem 0.75rem;
+            border-radius: 30px;
+        }
+
+        .summary-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 1.2rem 0;
+        }
+
+        .summary-item {
+            background: #faf7f0;
+            border-radius: 0.8rem;
+            padding: 0.9rem 1.3rem;
+            border: 1px solid #e2d3bb;
+        }
+
+        .correct-answer {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 0.4rem;
+        }
+
+        footer {
+            margin-top: 2.8rem;
+            text-align: right;
+            font-size: 0.8rem;
+            color: #ae9e88;
+            border-top: 1px solid #e5d9c4;
+            padding-top: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <a href="../index.html?part=3"
+        style="position:fixed;right:20px;bottom:30px;background:#5e4a34;color:#fffef9;padding:0.6rem 1.2rem;border-radius:3rem;font-family:'Georgia',serif;font-size:0.95rem;font-weight:600;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.15);z-index:999;transition:0.2s;border:1px solid #b3966f;"
+        onmouseover="this.style.background='#8b6942'" onmouseout="this.style.background='#5e4a34'">🏠 返回主页</a>
+    <div class="paper">
+        <h1>📜 Voynich Manuscript · 伏尼契手稿</h1>
+
+        <h2>📌 段落总结</h2>
+        <div class="summary-grid">
+            <div class="summary-item"><strong>第一段</strong><br><span
+                    class="zh-text">耶鲁大学贝内克图书馆收藏着世界上最珍贵的书籍，但最具争议的是一本不起眼的羊皮纸手稿，包含240多页未知年代和作者的图画与文字。其文字似乎是一种无人能破译的密码，以书商威尔弗里德·伏尼契的名字命名。</span><br><span
+                    class="en-text">Yale's Beinecke Library holds priceless books, but its most controversial possession
+                    is an unprepossessing vellum manuscript of about 240 pages of unknown age and authorship. The text
+                    seems to be some sort of code no one has been able to break. It is known as the Voynich manuscript,
+                    after book-dealer Wilfrid Voynich who bought it in 1912.</span></div>
+            <div class="summary-item"><strong>第二段</strong><br><span
+                    class="zh-text">手稿吸引了从业余爱好者到顶级密码破译者的关注。学术论文、书籍和网站都在致力于解读其内容。戈登·拉格博士说："大多数其他神秘事物涉及二手报告，但这个是你可以亲眼看到的。"</span><br><span
+                    class="en-text">The manuscript has attracted attention from amateur dabblers to top code-breakers.
+                    Academic research papers, books and websites are devoted to making sense of it. Dr Gordon Rugg says,
+                    "Most other mysteries involve second-hand reports, but this is one that you can see for
+                    yourself."</span></div>
+            <div class="summary-item"><strong>第三段</strong><br><span
+                    class="zh-text">手稿确实奇怪：一页页奇异的植物、占星符号和人物图画，伴随着看似某种速记的文字。伏尼契认为这是13世纪英国修道士罗杰·培根的作品。1921年纽博尔德声称找到了密码系统的关键，但后来证明他陷入了痴心妄想。</span><br><span
+                    class="en-text">It is certainly strange: drawings of weird plants, astrological symbolism and human
+                    figures, accompanied by a script looking like shorthand. Voynich believed it was the work of
+                    13th-century English monk Roger Bacon. In 1921 Newbold claimed to have found the key to the cipher,
+                    but had fallen victim to wishful thinking.</span></div>
+            <div class="summary-item"><strong>第四段</strong><br><span
+                    class="en-text">1944年，由威廉·弗里德曼带领的团队开始攻克这个谜题。他们分析字符频率，但很快陷入困境。手稿的"字母表"大小不明确——在17万字符的文本中可分辨出70多个不同符号。一些词出现的频率高于标准语言的预期。</span><br><span
+                    class="en-text">In 1944, a team led by William Friedman tackled the mystery. They analysed character
+                    frequencies but found themselves in deep water. The precise size of the "alphabet" was unclear —
+                    more than 70 distinct symbols among the 170,000-character text. Some words appeared more often than
+                    expected in a standard language.</span></div>
+            <div class="summary-item"><strong>第五段</strong><br><span
+                    class="zh-text">弗里德曼认为最合理的解释是"伏尼契语"是一种特别创造的人工语言，词语是基于概念而非语言学设计的。但丘吉尔指出这仍留下许多未解之谜。</span><br><span
+                    class="en-text">Friedman concluded that "Voynichese" is some sort of specially created artificial
+                    language, whose words are devised from concepts rather than linguistics. But Churchill notes this
+                    still leaves a host of questions unanswered.</span></div>
+            <div class="summary-item"><strong>第六-七段</strong><br><span
+                    class="zh-text">弗里德曼预见到计算机将成为关键工具。2001年兰迪尼博士使用光谱分析发现手稿包含真实词汇的迹象。然而第二年赞德伯根证明文本的熵与人工语言一致。</span><br><span
+                    class="en-text">Friedman suspected the computer would bring major insights. In 2001, Dr Landini used
+                    spectral analysis and found evidence that the manuscript contains genuine words. Yet the following
+                    year, Zandbergen showed the entropy of the text was consistent with an artificial language.</span>
+            </div>
+            <div class="summary-item"><strong>第八段</strong><br><span
+                    class="en-text">许多人坚信伏尼契手稿不是骗局——中世纪的骗子如何能从随机废话中创造出如此多信息的迹象？但拉格的新研究挑战了这一点。他使用1550年意大利数学家卡尔达诺发明的格栅系统，发现能在几个月内生成具有手稿基本特征的文本。</span><br><span
+                    class="en-text">Many are convinced the manuscript is not a hoax — how could a medieval hoaxer create
+                    so many tell-tale signs of a message from random nonsense? Yet Rugg challenged this. Using a system
+                    of a grille invented by Cardano in 1150, he found he could rapidly generate text with many of the
+                    basic traits of the manuscript.</span></div>
+            <div class="summary-item"><strong>第九段</strong><br><span
+                    class="zh-text">学者们意见分歧。赞德伯根仍怀疑文本有真实意义但可能永远无法破译。丘吉尔认为插图和文本的离奇暗示作者已与现实脱节。伏尼契手稿至今未失去其魅力，拉格说它是"任何人能要求的最具挑战性的谜题"。</span><br><span
+                    class="en-text">Scholars differ. Zandbergen still suspects the text has genuine meaning but may
+                    never be decipherable. Churchill suggests the sheer weirdness hints at an author who had lost touch
+                    with reality. The manuscript has lost none of its fascination. Rugg says it is "as challenging a
+                    puzzle as anyone could ask for."</span></div>
+        </div>
+
+        <h2>📋 题型解析</h2>
+
+        <h3><span class="section-label">Questions 27-30</span> 判断题</h3>
+        <div class="question-block">
+            <p><strong>27. TRUE</strong></p>
+            <p class="en-text">It is uncertain when the Voynich manuscript was written.</p>
+            <p class="zh-text">伏尼契手稿的写作时间不确定。</p>
+            <p class="zh-text">答案句：containing 240-odd pages of drawings and text of unknown age and
+                authorship（包含240多页未知年代和作者的图画与文字）</p>
+
+            <p><strong>28. NOT GIVEN</strong></p>
+            <p class="en-text">Wilfrid Voynich donated the manuscript to the Beinecke Library.</p>
+            <p class="zh-text">威尔弗里德·伏尼契将手稿捐赠给了贝内克图书馆。</p>
+
+            <p><strong>29. TRUE</strong></p>
+            <p class="en-text">Interest in the Voynich manuscript extends beyond that of academics and professional
+                codebreakers.</p>
+            <p class="zh-text">对伏尼契手稿的兴趣超出了学者和职业密码破译者的范围。</p>
+            <p class="zh-text">答案句：attracted the attention of everyone from amateur dabblers to top
+                code-breakers（吸引了从业余爱好者到顶级密码破译者的关注）</p>
+
+            <p><strong>30. FALSE</strong></p>
+            <p class="en-text">The text of the Voynich manuscript contains just under 70 symbols.</p>
+            <p class="zh-text">伏尼契手稿的文本包含不到70个符号。</p>
+            <p class="zh-text">答案句：It is possible to make out more than 70 distinct symbols（可分辨出超过70个不同符号）</p>
+        </div>
+
+        <h3><span class="section-label">Questions 31-34</span> 人物配对</h3>
+        <div class="question-block">
+            <p><strong>31. D (William Friedman)</strong></p>
+            <p class="en-text">The number of times that some words occur makes it unlikely that the manuscript is based
+                on an authentic language.</p>
+            <p class="zh-text">某些词出现的频率使手稿不太可能是基于真实语言的。</p>
+            <p class="zh-text">答案句：Friedman discovered that some words and phrases appeared more often than expected in
+                a standard language（弗里德曼发现一些词和短语出现的频率高于标准语言的预期）</p>
+
+            <p><strong>32. A (Gordon Rugg)</strong></p>
+            <p class="en-text">Unlike some other similar objects of fascination, people can gain direct access to the
+                Voynich manuscript.</p>
+            <p class="zh-text">与其他类似令人着迷的物品不同，人们可以直接访问伏尼契手稿。</p>
+            <p class="zh-text">答案句：Most other mysteries involve second-hand reports, but this is one that you can see
+                for yourself.（大多数其他神秘事物涉及二手报告，但这个是你可以亲眼看到的。）</p>
+
+            <p><strong>33. E (Rob Churchill)</strong></p>
+            <p class="en-text">The person who wrote the manuscript may not have been entirely sane.</p>
+            <p class="zh-text">写手稿的人可能精神不太正常。</p>
+            <p class="zh-text">答案句：Churchill have suggested that the sheer weirdness of the illustrations and text hints
+                at an author who had lost touch with reality（丘吉尔认为插图和文本的极度离奇暗示作者已与现实脱节）</p>
+
+            <p><strong>34. B (Roger Bacon)</strong></p>
+            <p class="en-text">It is likely that the author of the manuscript is the same person as suggested by Wilfrid
+                Voynich.</p>
+            <p class="zh-text">手稿的作者很可能就是威尔弗里德·伏尼契所认为的那个人。</p>
+            <p class="zh-text">答案句：Voynich himself believed that the manuscript was the work of the 13th-century English
+                monk Roger Bacon（伏尼契自己认为手稿是13世纪英国修道士罗杰·培根的作品）</p>
+        </div>
+
+        <h3><span class="section-label">Questions 35-39</span> 摘要填空</h3>
+        <div class="question-block">
+            <p><strong>35. microscope</strong></p>
+            <p class="en-text">William Newbold believed that the author had been able to look at cells through a <span
+                    class="answer-highlight">microscope</span>.</p>
+            <p class="zh-text">威廉·纽博尔德认为作者能够通过 <span class="answer-highlight">显微镜</span> 观察细胞。</p>
+
+            <p><strong>36. concepts</strong></p>
+            <p class="en-text">William Friedman concluded that the manuscript was written in an artificial language
+                based on <span class="answer-highlight">concepts</span>.</p>
+            <p class="zh-text">威廉·弗里德曼得出结论，手稿是用基于 <span class="answer-highlight">概念</span> 的人工语言写成的。</p>
+
+            <p><strong>37. computer</strong></p>
+            <p class="en-text">He believed that the <span class="answer-highlight">computer</span> would continue to
+                bring advances in code-breaking.</p>
+            <p class="zh-text">他相信 <span class="answer-highlight">计算机</span> 将继续推动密码破译的进展。</p>
+
+            <p><strong>38. spectral analysis</strong></p>
+            <p class="en-text">Dr Gabriel Landini used a system known as <span class="answer-highlight">spectral
+                    analysis</span> in his research.</p>
+            <p class="zh-text">加布里埃尔·兰迪尼博士在他的研究中使用了称为 <span class="answer-highlight">光谱分析</span> 的系统。</p>
+
+            <p><strong>39. table</strong></p>
+            <p class="en-text">Dr Gordon Rugg's system involved a grille that made it possible to quickly select symbols
+                that appeared in a <span class="answer-highlight">table</span>.</p>
+            <p class="zh-text">戈登·拉格博士的系统使用一个格栅，可以快速选择 <span class="answer-highlight">表格</span> 中出现的符号。</p>
+        </div>
+
+        <h3><span class="section-label">Question 40</span> 单选题</h3>
+        <div class="question-block">
+            <p><strong>40. 答案：C</strong></p>
+            <p class="en-text">The writer's main aim in this passage is to</p>
+            <p class="zh-text">作者写这篇文章的主要目的是</p>
+            <div class="correct-answer">
+                <p class="en-text"><strong>C</strong> describe the numerous attempts to decode the manuscript.</p>
+                <p class="zh-text"><strong>C</strong> 描述破译该手稿的众多尝试。</p>
+            </div>
+        </div>
+
+        <footer>雅思阅读解析 · Voynich Manuscript 伏尼契手稿</footer>
+    </div>
+</body>
+
+</html>
